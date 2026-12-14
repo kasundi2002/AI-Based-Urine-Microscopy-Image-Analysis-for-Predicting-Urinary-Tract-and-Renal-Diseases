@@ -1,0 +1,7 @@
+services:
+  frontend:
+    build:
+      context: .
+      args:
+        VITE_BACKEND_URL: ${VITE_BACKEND_URL}
+    image: ${DOCKERHUB_USERNAME}/urine-ai-frontend:${IMAGE_TAG:-latest}

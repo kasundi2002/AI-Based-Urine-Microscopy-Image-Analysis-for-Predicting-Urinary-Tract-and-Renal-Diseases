@@ -1,0 +1,6 @@
+services:
+  frontend:
+    image: ${DOCKERHUB_USERNAME}/urine-ai-frontend:${IMAGE_TAG:-latest}
+    ports:
+      - "80:80"
+    restart: unless-stopped
